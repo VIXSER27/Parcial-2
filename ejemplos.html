@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Ejemplos y Código - Desarrollo de Videojuegos</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <p class="site-title"> Desarrollo de Videojuegos</p>
+      <p class="lead">SI PUEDES IMAGINARLO PUEDES CREARLO</p>
+    </header>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html" class= + ('active' if filename=='index.html' else '') + >Inicio</a></li>
+        <li><a href="historia.html" class= + ('active' if filename=='historia.html' else '') + >Historia</a></li>
+        <li><a href="motores.html" class= + ('active' if filename=='motores.html' else '') + >Motores & Herramientas</a></li>
+        <li><a href="ejemplos.html" class= + ('active' if filename=='ejemplos.html' else '') + >Ejemplos & Código</a></li>
+        <li><a href="tendencias.html" class= + ('active' if filename=='tendencias.html' else '') + >Tendencias</a></li>
+      </ul>
+    </nav>
+
+    <main class="content">
+      
+<div class="card">
+  <h2>Ejemplos de Juegos y Fragmentos de Código</h2>
+  <p>Esta sección muestra ejemplos representativos y el fragmento de código clave que ilustra conceptos usados en cada juego.</p>
+
+  <div class="card">
+    <h3>Plataforma 2D - Movimiento y colisiones</h3>
+    <div class="img-row">
+      <figure><img src="img/ejemplo_platformer.jpg" alt="Juego 2D ejemplo"><figcaption>Plataforma 2D - personajes y físicas simples</figcaption></figure>
+    </div>
+    <p>Motor: Godot (GDScript). Ideal para prototipos 2D y mecánicas rápidas.</p>
+    <pre class="code-sample"><code># GDScript - movimiento 2D simple
+extends KinematicBody2D
+var speed = 200
+func _physics_process(delta):
+    var vel = Vector2.ZERO
+    vel.x = Input.get_action_strength("ui_right") - Input.get_action_strength("ui_left")
+    vel = vel.normalized() * speed
+    move_and_slide(vel)
+</code></pre>
+  </div>
+
+  <div class="card">
+    <h3>Escena 3D - Cámara y luz</h3>
+    <div class="img-row">
+      <figure><img src="img/ejemplo_scene3d.jpg" alt="Escena 3D ejemplo"><figcaption>Escena 3D con cámara y iluminación básica</figcaption></figure>
+    </div>
+    <p>Motor: Unity (C#). Ejemplo de una cámara simple que sigue al jugador.</p>
+    <pre class="code-sample"><code>// C# - movimiento de cámara simple (Unity)
+using UnityEngine;
+public class CamFollow : MonoBehaviour {
+  public Transform target;
+  public Vector3 offset;
+  void LateUpdate(){
+    transform.position = target.position + offset;
+  }
+}
+</code></pre>
+  </div>
+
+  <div class="card">
+    <h3>Indie - Estilo artístico</h3>
+    <div class="img-row">
+      <figure><img src="img/ejemplo_indie.jpg" alt="Juego indie"><figcaption>Estilo artístico indie y técnica híbrida</figcaption></figure>
+    </div>
+    <p>Lenguajes: C#, GDScript, o C++ (según motor). Pseudocódigo representativo:</p>
+    <pre class="code-sample"><code>// Pseudocódigo: lógica de disparo y cooldown
+if (canShoot) {
+  SpawnBullet();
+  canShoot = false;
+  StartCooldown();
+}
+</code></pre>
+  </div>
+</div>
+
+    </main>
+
+    <footer>
+      <p class="copy">© 2025 Todos los derechos reservados – PP (Pablo Pimentel)</p>
+    </footer>
+  </div>
+</body>
+</html>

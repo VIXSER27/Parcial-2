@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Motores y Herramientas - Desarrollo de Videojuegos</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <p class="site-title">Desarrollo de Videojuegos</p>
+      <p class="lead">SI PUEDES IMAGINARLO PUEDES CREARLO</p>
+    </header>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html" class= + ('active' if filename=='index.html' else '') + >Inicio</a></li>
+        <li><a href="historia.html" class= + ('active' if filename=='historia.html' else '') + >Historia</a></li>
+        <li><a href="motores.html" class= + ('active' if filename=='motores.html' else '') + >Motores & Herramientas</a></li>
+        <li><a href="ejemplos.html" class= + ('active' if filename=='ejemplos.html' else '') + >Ejemplos & Código</a></li>
+        <li><a href="tendencias.html" class= + ('active' if filename=='tendencias.html' else '') + >Tendencias</a></li>
+      </ul>
+    </nav>
+
+    <main class="content">
+      
+<div class="card">
+  <h2>Motores y Herramientas</h2>
+  <p>Los motores de juego facilitan la creación de videojuegos al proporcionar renderizado, físicas, sistemas de audio, y herramientas de edición. A continuación se describen los más usados:</p>
+  <div class="img-row">
+    <figure><img src="img/motores_unity.jpg" alt="Unity"><figcaption>Unity - C# (versátil para 2D/3D)</figcaption></figure>
+    <figure><img src="img/motores_unreal.jpg" alt="Unreal"><figcaption>Unreal Engine - C++ / Blueprints (gráficos AAA)</figcaption></figure>
+    <figure><img src="img/motores_godot.jpg" alt="Godot"><figcaption>Godot - GDScript/C# (ligero y open source)</figcaption></figure>
+  </div>
+  <h3>Principales Tecnologías de Desarrollo de Videojuegos</h3>
+
+<strong>Unity: Motor versátil y multiplataforma.</strong><br>
+<p>Unity es uno de los motores más populares en la industria del desarrollo de videojuegos gracias a su accesibilidad y soporte para múltiples plataformas (PC, consolas, móviles, VR y web). 
+Utiliza principalmente el lenguaje c# y cuenta con un entorno de trabajo visual que facilita la creación de escenas, animaciones y físicas. 
+Su Asset Store provee una amplia biblioteca de recursos listos para usar, y su enfoque modular permite tanto proyectos 2D como 3D.</p>
+<p>Unity destaca por su curva de aprendizaje moderada, comunidad extensa y documentación completa, lo que lo convierte en una opción ideal tanto para principiantes como para estudios profesionales. 
+Además, ofrece soporte para realidad aumentada (AR) y realidad virtual (VR) con kits integrados y compatibilidad con motores de renderizado modernos.</p>
+
+<strong>Unreal Engine: Motor de alto rendimiento para proyectos AAA.</strong><br>
+<p>Desarrollado por Epic Games, Unreal Engine es reconocido por su potencia gráfica y calidad visual cinematográfica. 
+Utiliza el lenguaje c++ y su sistema de programación visual Blueprints, que permite crear mecánicas complejas sin escribir código.
+Su renderizador basado en físicas (PBR) y su motor de iluminación avanzada hacen que sea la elección preferida para juegos AAA, simuladores y experiencias de realidad virtual de alto nivel.</p>
+<p>Unreal ofrece herramientas profesionales como el Nanite (geometría de alta fidelidad) y lumen (iluminación global dinámica), introducidas en Unreal Engine 5. 
+Su ecosistema es ideal para desarrollos de gran escala, aunque también se adapta a proyectos más pequeños gracias a su modelo gratuito con regalías condicionadas.</p>
+
+<strong>Godot: Motor libre y de código abierto.</strong><br>
+<p>Godot ha ganado popularidad por ser un motor completamente gratuito y open source, lo que le da una gran ventaja para desarrolladores independientes y educativos. 
+Su lenguaje principal es GDScript (inspirado en Python), aunque también soporta C#, C++ y visual scripting. 
+Cuenta con un editor ligero y personalizable que permite crear juegos 2D y 3D con una estructura basada en nodos, muy flexible y modular.</p>
+<p>Godot se destaca por su comunidad activa, su desarrollo colaborativo y la ausencia de costos de licencia. 
+Su filosofía de diseño prioriza la libertad creativa y la facilidad de uso, lo que lo convierte en una herramienta excelente para aprender las bases del diseño y la programación de videojuegos, así como para proyectos indie profesionales.</p>
+
+
+  <h3>Comparativa técnica</h3>
+  <table>
+    <tr><th>Motor</th><th>Lenguaje</th><th>Uso recomendado</th></tr>
+    <tr><td>Unity</td><td>C#</td><td>2D, prototipos, móviles, multiplataforma</td></tr>
+    <tr><td>Unreal</td><td>C++ / Blueprints</td><td>AAA, simulaciones y gráficos avanzados</td></tr>
+    <tr><td>Godot</td><td>GDScript / C#</td><td>Indie, aprendizaje, proyectos ligeros</td></tr>
+  </table>
+</div>
+
+    </main>
+
+    <footer>
+      <p class="copy">© 2025 Todos los derechos reservados – PP (Pablo Pimentel)</p>
+    </footer>
+  </div>
+</body>
+</html>

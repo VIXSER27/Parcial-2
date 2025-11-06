@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Tendencias en Desarrollo de Videojuegos</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <p class="site-title">Desarrollo de Videojuegos</p>
+      <p class="lead">SI PUEDES IMAGINARLO PUEDES CREARLO</p>
+    </header>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html" class= + ('active' if filename=='index.html' else '') + >Inicio</a></li>
+        <li><a href="historia.html" class= + ('active' if filename=='historia.html' else '') + >Historia</a></li>
+        <li><a href="motores.html" class= + ('active' if filename=='motores.html' else '') + >Motores & Herramientas</a></li>
+        <li><a href="ejemplos.html" class= + ('active' if filename=='ejemplos.html' else '') + >Ejemplos & Código</a></li>
+        <li><a href="tendencias.html" class= + ('active' if filename=='tendencias.html' else '') + >Tendencias</a></li>
+      </ul>
+    </nav>
+
+    <main class="content">
+      
+<div class="card">
+  <h2>Tendencias Actuales y Futuro</h2>
+  <p>Las principales tendencias incluyen VR/AR, IA aplicada a NPCs y generación procedural, desarrollo en la nube y microservicios para juegos como servicio (GaaS).</p>
+  <div class="img-row">
+    <figure><img src="img/tendencia_vr.jpg" alt="VR"><figcaption>Realidad Virtual: experiencias inmersivas</figcaption></figure>
+    <figure><img src="img/tendencia_ai.jpg" alt="IA"><figcaption>IA: NPCs inteligentes y generación procedural</figcaption></figure>
+    <figure><img src="img/tendencia_cloud.jpg" alt="Cloud dev"><figcaption>Cloud: colaboración y despliegue</figcaption></figure>
+  </div>
+
+  <h3>Tecnologías emergentes</h3>
+  <p><strong>IA y Procedural:</strong><br>
+    <p>La IA ya no solo controla cómo un enemigo te ve o se esconde; ahora también se usa para crear comportamientos complejos y adaptativos en NPCs. Por su parte, la generación procedural utiliza algoritmos para crear mundos, niveles o texturas de forma automática (piensa en Minecraft o No Man's Sky), ahorrando miles de horas de trabajo manual y permitiendo experiencias únicas en cada partida.
+     Juntas, pueden incluso generar diálogos o misiones que cambian según las acciones del jugador.</p>
+  <strong>Cloud Gaming:</strong><br>
+  <p>Cloud Gaming Para el jugador, es el "Netflix de los videojuegos": el juego corre en un servidor súper potente a kilómetros de distancia y se transmite (streaming) a tu pantalla, permitiéndote jugar títulos AAA en un móvil o un portátil básico. Para el desarrollador, la nube está revolucionando la colaboración.
+    En lugar de mover archivos pesados, los equipos usan servidores remotos para alojar el proyecto, permitiendo que artistas, programadores y diseñadores en diferentes países trabajen juntos sobre la misma versión del juego en tiempo real.</p>
+  <strong>Herramientas low-code:</strong></p>
+  <p>Las herramientas low-code (tambien las no-code) están democratizando la creación de juegos. En lugar de escribir miles de líneas de código C++ o C#, estas plataformas usan interfaces visuales, como el "Blueprinting" de Unreal Engine. Arrastras y conectas nodos (cajas de lógica) para definir qué pasa.
+    Esto es oro para el prototipado rápido: permite a diseñadores y artistas probar ideas de jugabilidad en horas en lugar de días, sin necesidad de ser un gurú de la programación, haciendo el desarrollo mucho más accesible para todos.</p>
+
+  <h3>Ejemplos de utilizacion de estas tendencias</h3>
+  <ul>
+    <li><strong>IA Procedural</strong> Un ejemplo destacado es No Man’s Sky, donde cada planeta, criatura y ecosistema se genera automáticamente mediante algoritmos procedurales, ofreciendo millones de combinaciones únicas.</li>
+    <li><strong>Cloud Gaming</strong>  utilizan plataformas como Xbox Cloud Gaming, NVIDIA GeForce Now y Google Stadia permiten disfrutar de juegos exigentes como Cyberpunk 2077 o Assassin’s Creed Odyssey directamente desde navegadores o dispositivos móviles, sin necesidad de consolas o computadoras potentes.</li>
+    <li><strong>Herramientas low-code</strong> se a utilizado en Plataformas como Construct 3, GameMaker Studio y RPG Maker permiten diseñar mecánicas, escenarios y animaciones de forma visual. Ejemplos como Undertale, creado con GameMaker, o To the Moon, desarrollado en RPG Maker,</li>
+  </ul>
+</div>
+
+    </main>
+
+    <footer>
+      <p class="copy">© 2025 Todos los derechos reservados – PP (Pablo Pimentel)</p>
+    </footer>
+  </div>
+</body>
+</html>
